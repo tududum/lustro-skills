@@ -96,7 +96,7 @@ Uživatel bude seznam číst v mobilu před návštěvou, ne studovat. Drž ho k
 4. **Co seznam nepokrývá:** které obce, zdroje nebo typ firem jsi neprošel a že seznam není úplný.
 5. **Data:** Lustro.cz k datu, které profil uvádí, a použité katalogy.
 
-Když umíš zapisovat soubory a firem je víc než deset nebo o to uživatel řekne, ulož i tabulku: .xlsx s IČO jako textem, nebo aspoň CSV (středník, UTF-8 s BOM; Excel v něm IČO usekne úvodní nuly, celé zůstane v odkazu), kde jsou místo, kontakt a výhrada ve vlastních sloupcích a navíc IČO a odkaz. Rok narození a bydliště do něj nepatří. Malé firmy mívají sídlo u jednatele doma, proto uváděj adresu podniku nebo kanceláře z webu a u holého sídla napiš, že může jít o byt.
+Když umíš zapisovat soubory a firem je víc než deset nebo o to uživatel řekne, ulož i tabulku: .xlsx s IČO jako textem, nebo aspoň CSV (středník, UTF-8 s BOM; Excel v něm IČO usekne úvodní nuly, celé zůstane v odkazu). CSV piš knihovnou nebo skriptem, ne ručně: buňka se středníkem, uvozovkou nebo zalomením musí být v uvozovkách, jinak se v Excelu posunou sloupce. Tabulka, kde jsou místo, kontakt a výhrada ve vlastních sloupcích a navíc IČO a odkaz. Rok narození a bydliště do něj nepatří. Malé firmy mívají sídlo u jednatele doma, proto uváděj adresu podniku nebo kanceláře z webu a u holého sídla napiš, že může jít o byt.
 
 ### 7. Nabídni finanční analýzu a další krok
 

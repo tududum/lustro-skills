@@ -1,0 +1,33 @@
+name: Vydání
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  vydani:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Zipy skillů
+        run: scripts/zipy.sh
+
+      - name: Vydání podle verze pluginu
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          verze="v$(jq -r .version plugins/lustro/.claude-plugin/plugin.json)"
+          if gh release view "$verze" >/dev/null 2>&1; then
+            if ! git diff --quiet "$verze" HEAD -- plugins; then
+              echo "::warning::Skilly se od $verze změnily, ale version v plugin.json ne. Uživatelé změnu nedostanou, dokud verzi nezvednete."
+            fi
+          else
+            gh release create "$verze" dist/*.zip --title "$verze" --generate-notes
+          fi

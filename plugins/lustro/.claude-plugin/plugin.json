@@ -1,0 +1,19 @@
+{
+  "name": "lustro",
+  "version": "0.1.0",
+  "description": "Připojí Lustro.cz a přidá skill, který najde potenciální zákazníky mezi českými firmami.",
+  "author": {
+    "name": "tududum s.r.o.",
+    "url": "https://lustro.cz"
+  },
+  "homepage": "https://lustro.cz/ai-asistenti",
+  "license": "MIT",
+  "keywords": [
+    "lustro",
+    "české firmy",
+    "zákazníci",
+    "leady",
+    "ARES"
+  ],
+  "privacyPolicyUrl": "https://lustro.cz/ochrana-osobnich-udaju"
+}

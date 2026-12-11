@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "lustro",
+  "description": "Skilly pro práci s Lustrem (lustro.cz) v AI asistentovi.",
+  "owner": {
+    "name": "tududum s.r.o.",
+    "url": "https://lustro.cz"
+  },
+  "plugins": [
+    {
+      "name": "lustro",
+      "source": "./plugins/lustro",
+      "description": "Připojí Lustro.cz a přidá skill, který najde potenciální zákazníky mezi českými firmami."
+    }
+  ]
+}

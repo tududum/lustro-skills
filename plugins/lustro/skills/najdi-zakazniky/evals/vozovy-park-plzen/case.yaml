@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: vozovy-park-plzen
+expected_outcome: |
+  Osm stavebních firem z Plzeňska s 10–50 zaměstnanci a doloženým počtem vozidel z registru vozidel, seřazených podle vhodnosti, s odkazem na Lustro.

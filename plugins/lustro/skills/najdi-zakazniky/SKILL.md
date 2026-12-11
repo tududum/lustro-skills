@@ -26,6 +26,7 @@ Pak si zadání přelož na to, co jde ověřit:
 - **Tvrdá podmínka** firmu vyřadí, když ji nesplní (obor, místo, firma žije).
 - **Měkká podmínka** posouvá pořadí (velikost, víc provozoven, stáří firmy). Když ji uživatel sám jmenoval, třeba slovem „ideálně“, hledej tak dlouho, až seznam naplníš firmami, které ji splňují. Ostatní patří mezi náhradníky.
 - **Signál** říká, proč zrovna teď: nová firma, nová provozovna, změna jednatele, získaná zakázka nebo dotace, stárnoucí vozový park. Které signály sedí k jakému produktu a kde je v Lustru najdeš, je v [references/signaly.md](references/signaly.md).
+- **Finance** rozhodují, kdo si produkt může dovolit a kdo do něj teď bude investovat: tržby a jejich vývoj, zisk, peníze na účtu, zadluženost, opotřebený majetek. Čím dražší produkt nebo delší závazek, tím víc váží. Co z čísel číst, je v [references/signaly.md](references/signaly.md#finance-kdo-si-to-může-dovolit).
 
 Ukaž to uživateli ve třech až pěti řádcích a pokračuj, nečekej na schválení. Když mu něco nesedí, ozve se.
 
@@ -69,6 +70,8 @@ U nadějných kandidátů si přečti `profil_firmy`; sekci `zivnosti` přidej, 
 
 **Stejný majitel.** Když profil u jednatele hlásí angažmá v dalších firmách, ověř je nástrojem `osoba`. Kdo má čtyři podniky, je jedna schůzka a čtyři prodeje. Spoj je do jednoho řádku a posuň nahoru.
 
+**Finance.** Souhrn profilu ukazuje, co je ze závěrek vytěžené: tržby, zisk, vlastní kapitál, peníze a hodnocení poslední závěrky. Čísla, která profil má, rovnou použij jako signál; celou sekci `finance` (všechny výkazy a ukazatele po letech) otevři jen u nejlepších kandidátů, je dlouhá. Když profil píše, že čísla nemá, zapiš si cenu analýzy, kterou uvádí, a nabídni ji v kroku 7. Živnostníci závěrky nezveřejňují, u nich finance nebudou.
+
 **Opravdu fungují?** Rejstřík nepozná podnik, který má od léta zavřeno. U všech kandidátů na první místa se podívej na web nebo poslední zprávy: otevírací doba, sezónní přestávka, oznámení o konci. Přestávka firmu nevyřazuje, jen napiš, do kdy trvá.
 
 ### 5. Seřaď a zdůvodni
@@ -86,23 +89,35 @@ Uživatel bude seznam číst v mobilu před návštěvou, ne studovat. Drž ho k
 1. Jedna až dvě věty: kolik firem, koho obejít prvního a proč.
 2. Tabulka, zvlášť pro A a B (u jednoho majitele s více podniky jeden řádek):
 
-   | # | Podnik, firma a místo | Kdo rozhoduje | Proč zrovna oni | Kontakt a na co pozor |
+   | # | Podnik, firma a místo | Kdo rozhoduje | Proč zrovna oni | Hospodaření | Kontakt a na co pozor |
 
-   Název firmy odkazuj na profil v Lustru. Ve sloupci „Kdo rozhoduje“ je jméno a funkce, u podmínky na věk jen „splňuje“ nebo „na hraně“, ne rok narození. Když uživatel zadal čísla (počet lidí, vozů, provozoven), přidej pro ně sloupec.
+   Název firmy odkazuj na profil v Lustru. Ve sloupci „Kdo rozhoduje“ je jméno a funkce, u podmínky na věk jen „splňuje“ nebo „na hraně“, ne rok narození. Ve sloupci „Hospodaření“ je pár čísel z poslední závěrky a jejich výklad („tržby 42 mil. Kč, rostou třetí rok; 7 mil. Kč na účtu“), nebo „neznámé, analýza 5 kreditů“, nebo u živnostníka „závěrky nezveřejňuje“. Když čísla nemá žádná firma ze seznamu, sloupec vynech a řekni to jednou větou u nabídky analýzy. Když uživatel zadal čísla (počet lidí, vozů, provozoven), přidej pro ně sloupec.
 3. **Náhradníci a vyřazení:** jedním odstavcem, koho by byla škoda vynechat a proč vypadly ostatní, se dvěma třemi příklady. Uživatel tak pozná, jestli jsi nevyřadil něco, co chtěl.
 4. **Co seznam nepokrývá:** které obce, zdroje nebo typ firem jsi neprošel a že seznam není úplný.
 5. **Data:** Lustro.cz k datu, které profil uvádí, a použité katalogy.
 
 Když umíš zapisovat soubory a firem je víc než deset nebo o to uživatel řekne, ulož i tabulku: .xlsx s IČO jako textem, nebo aspoň CSV (středník, UTF-8 s BOM; Excel v něm IČO usekne úvodní nuly, celé zůstane v odkazu), kde jsou místo, kontakt a výhrada ve vlastních sloupcích a navíc IČO a odkaz. Rok narození a bydliště do něj nepatří. Malé firmy mívají sídlo u jednatele doma, proto uváděj adresu podniku nebo kanceláře z webu a u holého sídla napiš, že může jít o byt.
 
-### 7. Nabídni další krok
+### 7. Nabídni finanční analýzu a další krok
 
-Nabídni jeden nebo dva, které dávají smysl, ne celý výčet:
+**Finanční analýza je první nabídka**, kdykoli některé firmě ze skupiny A chybí čísla. Prodávat firmě, o které nevíte, jestli má z čeho zaplatit, je střelba naslepo, a za pár kreditů se to dá zjistit. Analýza dotáhne účetní závěrky ze sbírky listin a vytěží z nich tržby, zisk, peníze, zadluženost a další ukazatele za několik let.
+
+Nabídka musí být konkrétní, ne „můžu objednat finanční analýzu“:
+
+1. **U kterých firem**: jmenovitě, obvykle firmy ze skupiny A bez čísel, nejvýš pět.
+2. **Co se dozví pro svůj prodej**: jednou větou podle produktu. U drahé investice „uvidíte, kdo má peníze na účtu a kdo je třetí rok v zisku“, u leasingu „kdo už je zadlužený“, u softwaru na efektivitu „komu rostou osobní náklady rychleji než tržby“.
+3. **Kolik to stojí**: cena za firmu, jak ji uvádí profil, součet nejvýš a zůstatek kreditů (je v profilu, jinak nástroj `kredity`).
+4. **Jak dlouho**: obvykle do deseti minut. Výsledek počkáš a seznam podle něj přeřadíš.
+
+Jeden souhlas uživatele platí pro firmy a součet, které jsi jmenoval. Pak volej `financni_analyza_objednat` s `potvrzuji: true` u každé firmy, počkej na výsledky (`financni_analyza_vysledek`) a předej seznam znovu: s doplněným hospodařením, novým pořadím a jednou větou u každé firmy, co z čísel plyne pro prodej. Bez souhlasu nic neobjednávej. Když kredity nestačí, řekni kolik chybí; dokoupení je na webu Lustra.
+
+Když uživatel už v zadání řekl, že mu jde o finance („firmy, které mají na investici“, „ať zaplatí“), nabídni analýzu hned u předběžného seznamu, ať se podle čísel řadí od začátku.
+
+Vedle analýzy nabídni nejvýš jednu další věc, která dává smysl:
 
 - text pro první kontakt (návštěva, dopis, hovor) na míru nejlepším třem,
 - trasu, když jde o obchůzku,
-- hlídání vybraných firem přes `hlidani_upravit`: uživateli přijde e-mail, když se u nich něco změní,
-- finanční analýzu u dvou tří největších příležitostí. Stojí kredity, cenu vrací profil a objednává se jen po výslovném souhlasu uživatele.
+- hlídání vybraných firem přes `hlidani_upravit`: uživateli přijde e-mail, když se u nich něco změní, třeba nová závěrka.
 
 ## Oslovení a osobní údaje
 

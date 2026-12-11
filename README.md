@@ -18,7 +18,7 @@ Další příklady:
 
 > Jsme subdodavatel elektroinstalací. Kdo teď staví pro města na Vysočině?
 
-U každé firmy dostanete odkaz na její profil, důvod, jméno toho, kdo rozhoduje, cestu ke kontaktu a upozornění, když je na co si dát pozor.
+U každé firmy dostanete odkaz na její profil, důvod, jméno toho, kdo rozhoduje, hospodaření ze závěrek, cestu ke kontaktu a upozornění, když je na co si dát pozor. Kde čísla chybí, asistent nabídne finanční analýzu: za pár kreditů zjistíte, kdo má peníze na investici a kdo je v zisku, a seznam se podle toho přeřadí.
 
 ### Co od něj nečekejte
 

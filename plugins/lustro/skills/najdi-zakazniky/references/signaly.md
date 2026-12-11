@@ -41,4 +41,22 @@ Signál je domněnka, ne fakt. Piš „od června druhá provozovna, nejspíš �
 - Insolvence, likvidace, zánik: vyřaď.
 - Nespolehlivý plátce DPH, záporný vlastní kapitál: prodat jde, ale radši předem nebo se zálohou. Napiš to do sloupce „Pozor na“.
 - Nový jednatel, nové sídlo a nový společník krátce po sobě: může to být prodaná nebo přebíraná firma. Ověř historii, než ji pošleš nahoru.
-- Tržby a zisk v profilu často nejsou. Dotáhne je finanční analýza za kredity; objednej ji jen u vybraných firem a jen se souhlasem uživatele.
+- Tržby a zisk v profilu často nejsou. Dotáhne je finanční analýza za kredity, viz níž.
+
+## Finance: kdo si to může dovolit
+
+Čísla ze závěrek řeknou, jestli má firma z čeho platit a jestli roste, a některé ukazatele ukážou i potřebu. Souhrn je v `profil_firmy`, všechny výkazy a ukazatele po letech v sekci `finance`. Když chybí, nabídni finanční analýzu (SKILL.md, krok 7).
+
+| Co v číslech vidíš | Co může znamenat | Komu se hodí |
+| --- | --- | --- |
+| Tržby rostou dva tři roky po sobě | Roste a investuje, nové pobočky, lidi, vybavení | Skoro každému |
+| Zisk několik let po sobě, vlastní kapitál roste | Má z čeho platit a nepřežívá od měsíce k měsíci | Dražší produkty, delší smlouvy |
+| Hodně peněz na účtu proti nákladům | Rezerva na investici; dělí se peníze ročními náklady (výkonová spotřeba + osobní náklady) | Investice, vybavení, software |
+| Ztráta, nebo záporný vlastní kapitál | Šetří, nebo je v potížích | Levnější varianta, splátky, platba předem. Do „Pozor na“ |
+| Vysoká zadluženost (cizí zdroje nad 70 % aktiv) | Další úvěr ani leasing nejspíš nedostane | Opatrně u leasingu a financování |
+| Odepsanost majetku nad 70 % | Stroje, auta a vybavení dosluhují | Obnova vybavení, leasing, servis |
+| Osobní náklady rostou rychleji než tržby | Lidé jsou drahý problém | Automatizace, software, outsourcing |
+| Dlouhá doba inkasa pohledávek (nad 60 dnů) | Zákazníci platí pozdě, firmě chybí peníze | Faktoring, vymáhání, fakturační software |
+| Velké zásoby proti tržbám | Peníze leží ve skladu | Skladový software, logistika |
+
+Z čísel nedělej skóre ani verdikt („zdravá firma“). Napiš, co vidíš, a co to může znamenat pro prodej: „7,3 mil. Kč na účtu a třetí rok v zisku, na roční předplatné má“. Čísla jsou z poslední zveřejněné závěrky, uváděj rok.
